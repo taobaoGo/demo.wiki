@@ -13,6 +13,10 @@ golint 目录名或文件名
 apt install golang-golang-x-tools
 goimports
 ```
+4. go vet
+```
+go vet <directory|files>
+```
 
 - https://github.com/golang/go/wiki/CodeReviewComments
 - https://github.com/uber-go/guide/blob/master/style.md
