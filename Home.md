@@ -8,7 +8,7 @@ gofmt 目录名或文件名
 apt install golint
 golint 目录名或文件名
 ```
-3. 检查导入包
+3. goimports检查导入包
 ``` shell
 apt install golang-golang-x-tools
 goimports
